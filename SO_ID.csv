@@ -1,1 +1,23 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,xe con do ben trai gan xe ghi hinh (x~15.6m y~6.1m),0,23,1
+2,Car,xe con do ben trai hang giua (x~24.1m y~6.1m),0,20,1
+3,Van,xe van lon giua duong chi xuat hien frame 0 (x~27.4m y~0.2m),0,0,1
+4,Van,xe van di chuyen nguoc chieu ben trai (x~40.8m ve 19.4m y~3.4-4.2m),0,23,1
+5,Cyclist,nguoi di xe dap di chuyen ben trai (x~29.6m ve 5.3m y~4.1m),0,23,1
+6,Pedestrian,nguoi di bo phia sau ben phai nhom xa phia ngoai (x~-17.1m y~-5.0m),0,10,1
+7,Pedestrian,nguoi di bo phia sau ben phai nhom xa phia trong (x~-17.0m y~-4.3m),0,10,1
+8,Pedestrian,nguoi di bo phia sau ben phai nhom gan phia ngoai (x~-6.6m y~-5.5m),0,11,1
+9,Pedestrian,nguoi di bo phia sau ben phai nhom gan phia trong (x~-6.4m y~-4.6m),0,11,1
+10,Pedestrian,nguoi di bo nhom 5 nguoi ben phai (x~11.4m y~-8.2m),0,11,1
+11,Pedestrian,nguoi di bo nhom 5 nguoi ben phai (x~11.7m y~-6.0m),0,11,1
+12,Pedestrian,nguoi di bo nhom 5 nguoi ben phai (x~11.8m y~-6.8m),0,11,1
+13,Pedestrian,nguoi di bo nhom 5 nguoi ben phai (x~11.8m y~-5.0m),0,12,1
+14,Pedestrian,nguoi di bo nhom 5 nguoi ben phai (x~11.9m y~-7.5m),0,11,1
+15,Pedestrian,nguoi di bo le ben phai via he xa (x~19.5m y~-9.2m),0,15,1
+16,Pedestrian,nguoi di bo nhom 3 nguoi phia truoc ben phai o giua (x~35.9m y~-4.6m),0,17,1
+17,Pedestrian,nguoi di bo nhom 3 nguoi phia truoc ben phai gan duong nhat (x~35.9m y~-3.8m),0,24,1
+18,Pedestrian,nguoi di bo nhom 3 nguoi phia truoc ben phai ngoai cung (x~36.0m y~-5.4m),0,24,1
+19,Pedestrian,nguoi di bo nhom 2 nguoi ben trai via he ben trong (x~21.2m y~8.1m),1,16,1
+20,Pedestrian,nguoi di bo nhom 2 nguoi ben trai via he ben ngoai (x~21.3m y~8.7m),1,16,1
+21,Car,xe con do ben trai xa hon (x~32.1m y~6.3m),12,24,4
+22,Car,xe con do ben trai cuoi hang (x~38.8m y~6.7m),22,24,5
