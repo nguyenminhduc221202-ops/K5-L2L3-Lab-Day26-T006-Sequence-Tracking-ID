@@ -12,11 +12,11 @@ STT khớp với tên tệp cá nhân `1.json`...`5.json`; khúc frame theo nhó
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-| 1 | Nguyễn Viết Tiến | 03140 | Chưa cung cấp | 0–3 | Trưởng nhóm / ghép |
-| 2 | Phạm Lâm Anh | 03029 | Chưa cung cấp | 3–7 | Giữ guideline |
-| 3 | Phạm Thanh Tùng | 03159 | Chưa cung cấp | 7–11 | Giữ sổ ID |
-| 4 | Nguyễn Minh Đức | 03059 | Chưa cung cấp | 11–16 | QC + kiểm hướng/kích thước |
-| 5 | Lâm Trung Hiếu | 03048 | Chưa cung cấp | 16–24 | Viết báo cáo nhóm |
+| 1 | Nguyễn Viết Tiến | 03140 | nguyenviettien161204@gmail.com | 0–3 | Trưởng nhóm / ghép |
+| 2 | Phạm Lâm Anh | 03029 | lamanhpham0@gmail.com | 3–7 | Giữ guideline |
+| 3 | Phạm Thanh Tùng | 03159 | tungpham1824@gmail.com | 7–11 | Giữ sổ ID |
+| 4 | Nguyễn Minh Đức | 03059 | nguyenminhduc221202@gmail.com | 11–16 | QC + kiểm hướng/kích thước |
+| 5 | Lâm Trung Hiếu | 03048 | lamtrunghieuq@gmail.com | 16–24 | Viết báo cáo nhóm |
 
 ## Đóng góp cá nhân
 
